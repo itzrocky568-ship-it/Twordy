@@ -122,4 +122,3 @@ MIT License
 **Author:** Rocky  
 **Tool:** twordy – Common User Profiler & Password Generator  
 **Version:** 1.0
-```
